@@ -40,7 +40,9 @@ button {
     color: white;
     background-color: #0F6cbd;
 }
-
+button:hover{
+    background-color: #0289ff;
+}
 input {
     padding: 12px;
     margin-left: 44px;
