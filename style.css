@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.master {
+    background-image: url(./microsoft\ bg.svg);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+
+}
+
+.login-box {
+    border: none;
+    border-radius: 15px;
+    box-shadow:  0 0 10px#828080;
+    width: 30%;
+    height: 60vh;
+    background-color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    margin: 120px;
+}
+
+button {
+    width: 80%;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    margin-left: 42px;
+    color: white;
+    background-color: #0F6cbd;
+}
+
+input {
+    padding: 12px;
+    margin-left: 44px;
+    width: 80%;
+    display: flex;
+
+}
+
+img {
+    width: 10%;
+}
+
+h2 {
+    margin-right: 40px;
+    opacity: 0.5;
+
+    width: 100%;
+}
+
+h1 {
+    opacity: 0.8;
+    color: #242424;
+}
+
+p {
+    opacity: 0.9;
+}
+
+.forgot {
+    display: flex;
+    margin-left: 42px;
+    color: #0F6cbd;
+    text-decoration: none;
+}
+
+.forgot:hover {
+    text-decoration-line: underline;
+}
+
+.new {
+    display: flex;
+    justify-content: center;
+}
+
+.a-1 {
+    color: #0F6cbd;
+    text-decoration: none;
+}
+
+.a-1:hover {
+    text-decoration-line: underline;
+}
+
+.footer p {
+    display: flex;
+    width: 100%;
+    justify-content: space-evenly;
+
+
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    color: grey;
+    font-size: small;
+    width: 120%;
+}
+
+.endp {
+    font-weight: 0;
+    font-size: smaller;
+    margin-top: 5px;
+}
+/*create page*/
+.createh1{
+font-size: 25px;
+color: black;
+}
+/* .btn2{
+    margin-bottom: 50px;
+} */
+.p2{
+    margin-bottom: 50px;
+}
